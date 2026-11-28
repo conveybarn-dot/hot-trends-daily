@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.log
+
+# macOS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Local overrides (never commit your own source list by accident)
+my-sources.json
